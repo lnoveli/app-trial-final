@@ -1,0 +1,187 @@
+{
+  "program": {
+    "name": "Shape Rugby",
+    "blockDurationWeeks": 10,
+    "goal": "Construir um fisico inspirado em atletas de rugby: pernas volumosas, gluteos desenvolvidos, peitoral cheio, ombros largos, cintura visualmente estreita e alta frequencia para inferiores.",
+    "parameters": {
+      "compoundRest": "2-3 min",
+      "isolationRest": "60-90 s",
+      "rirWeeks1To4": 2,
+      "rirWeeks5To10": "0-1",
+      "eccentricCadence": "2-3 s"
+    },
+    "techniques": [
+      {
+        "name": "Drop Set",
+        "summary": "Ao atingir a falha tecnica, reduza a carga e continue com reps controladas.",
+        "science": "Aumenta o estresse metabolico sem alongar muito a sessao. Use com parcimonia para controlar fadiga."
+      },
+      {
+        "name": "Rest-Pause",
+        "summary": "Faca uma serie proxima da falha, descanse 10-20 s e execute mini-series adicionais.",
+        "science": "Eleva reps efetivas em pouco tempo, especialmente em isoladores seguros."
+      },
+      {
+        "name": "Drop Set Duplo",
+        "summary": "Duas reducoes de carga na mesma serie final.",
+        "science": "Tecnica intensa para musculos pequenos ou maquinas estaveis, com alto custo de fadiga local."
+      },
+      {
+        "name": "Isometria no pico de contracao",
+        "summary": "Segure 1-3 s no ponto de maior contracao antes da fase excentrica.",
+        "science": "Melhora controle motor e percepcao do musculo alvo sem exigir cargas maximas."
+      }
+    ]
+  },
+  "workouts": [
+    {
+      "id": "A",
+      "name": "Treino A",
+      "title": "Inferior Pesado + Pump de Peito",
+      "focus": "Quadriceps, gluteos, panturrilhas e peitoral",
+      "warmup": ["5 min bicicleta", "2 series leves de extensora", "Mobilidade de quadril"],
+      "exercises": [
+        {
+          "id": "a-squat",
+          "name": "Agachamento Livre com Barra",
+          "group": "Quadriceps",
+          "sets": 5,
+          "reps": "5-6",
+          "rir": 2,
+          "restSeconds": 180,
+          "execution": "Descer ate abaixo da paralela mantendo lombar neutra.",
+          "advancedTechnique": "",
+          "notes": "Priorize amplitude, bracing e trajetoria estavel.",
+          "lastLoad": 0
+        },
+        {
+          "id": "a-hack",
+          "name": "Hack Squat",
+          "group": "Quadriceps",
+          "sets": 4,
+          "reps": "8-10",
+          "rir": 2,
+          "restSeconds": 120,
+          "execution": "Controle a descida e mantenha joelhos alinhados aos pes.",
+          "advancedTechnique": "",
+          "notes": "Evite travar os joelhos no topo.",
+          "lastLoad": 0
+        },
+        {
+          "id": "a-legpress",
+          "name": "Leg Press 45",
+          "group": "Quadriceps",
+          "sets": 4,
+          "reps": "10-12",
+          "rir": 2,
+          "restSeconds": 120,
+          "execution": "Amplitude profunda com pelve estavel.",
+          "advancedTechnique": "Drop Set na ultima serie.",
+          "notes": "Controle a fase excentrica por 2-3 s.",
+          "lastLoad": 0
+        },
+        {
+          "id": "a-extensora",
+          "name": "Cadeira Extensora",
+          "group": "Quadriceps",
+          "sets": 3,
+          "reps": "12-15",
+          "rir": 1,
+          "restSeconds": 75,
+          "execution": "Pausa curta no pico e descida controlada.",
+          "advancedTechnique": "Rest-Pause na ultima serie.",
+          "notes": "Nao balance o tronco.",
+          "lastLoad": 0
+        },
+        {
+          "id": "a-hipthrust",
+          "name": "Hip Thrust Smith",
+          "group": "Gluteos",
+          "sets": 4,
+          "reps": "10-12",
+          "rir": 2,
+          "restSeconds": 90,
+          "execution": "Pelve em retroversao no topo, queixo levemente baixo.",
+          "advancedTechnique": "",
+          "notes": "Segure o pico por 1 s.",
+          "lastLoad": 0
+        },
+        {
+          "id": "a-calf",
+          "name": "Panturrilha em Pe Smith",
+          "group": "Panturrilhas",
+          "sets": 4,
+          "reps": "15-20",
+          "rir": 1,
+          "restSeconds": 60,
+          "execution": "Alongue embaixo e suba ate o pico.",
+          "advancedTechnique": "",
+          "notes": "Evite reps curtas.",
+          "lastLoad": 0
+        },
+        {
+          "id": "a-incline",
+          "name": "Supino Inclinado Smith",
+          "group": "Peitoral",
+          "sets": 3,
+          "reps": "10-12",
+          "rir": 2,
+          "restSeconds": 90,
+          "execution": "Escapulas encaixadas e cotovelos sob controle.",
+          "advancedTechnique": "",
+          "notes": "Pump tecnico, sem buscar carga maxima.",
+          "lastLoad": 0
+        },
+        {
+          "id": "a-crossover",
+          "name": "Crossover Cabo Baixo Alto",
+          "group": "Peitoral",
+          "sets": 3,
+          "reps": "12-15",
+          "rir": 1,
+          "restSeconds": 60,
+          "execution": "Cruze as maos na linha alta do peitoral.",
+          "advancedTechnique": "Drop Set.",
+          "notes": "Mantenha tensao continua.",
+          "lastLoad": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Treino B",
+      "title": "Peitoral + Ombros",
+      "focus": "Peitoral, deltoides e bracos",
+      "warmup": ["Band Pull Apart 2x15", "Rotacao externa com cabo"],
+      "exercises": [
+        {"id":"b-incline","name":"Supino Inclinado Smith","group":"Peitoral","sets":5,"reps":"5-6","rir":2,"restSeconds":180,"execution":"Banco inclinado, escapulas firmes e controle total.","advancedTechnique":"","notes":"Base pesada do dia.","lastLoad":0},
+        {"id":"b-peck","name":"Peck Deck","group":"Peitoral","sets":4,"reps":"10-12","rir":1,"restSeconds":75,"execution":"Abrir com controle e fechar espremendo o peitoral.","advancedTechnique":"Rest Pause","notes":"Use seguranca da maquina para chegar perto da falha.","lastLoad":0},
+        {"id":"b-cross-high","name":"Crossover Alto Baixo","group":"Peitoral","sets":3,"reps":"12-15","rir":1,"restSeconds":60,"execution":"Trazer cabos em diagonal para baixo.","advancedTechnique":"Drop Set","notes":"Foco em encurtamento.","lastLoad":0},
+        {"id":"b-dips","name":"Paralelas","group":"Peitoral","sets":3,"reps":"8-10","rir":2,"restSeconds":120,"execution":"Leve inclinacao do tronco e amplitude confortavel.","advancedTechnique":"","notes":"Adicione carga apenas mantendo tecnica.","lastLoad":0},
+        {"id":"b-military","name":"Desenvolvimento Militar","group":"Ombros","sets":4,"reps":"6-8","rir":2,"restSeconds":150,"execution":"Core firme e barra subindo em linha eficiente.","advancedTechnique":"","notes":"Nao hiperestenda a lombar.","lastLoad":0},
+        {"id":"b-lateral-db","name":"Elevacao Lateral Halteres","group":"Ombros","sets":4,"reps":"12-15","rir":1,"restSeconds":60,"execution":"Cotovelos lideram o movimento, sem impulso.","advancedTechnique":"Drop Set Duplo","notes":"Deltoide medial como prioridade.","lastLoad":0},
+        {"id":"b-lateral-cable","name":"Elevacao Lateral Cabo","group":"Ombros","sets":3,"reps":"15","rir":1,"restSeconds":60,"execution":"Cabo atras do corpo, tensao desde o inicio.","advancedTechnique":"","notes":"Controle fino, carga moderada.","lastLoad":0},
+        {"id":"b-triceps","name":"Triceps Corda","group":"Triceps","sets":3,"reps":"12-15","rir":1,"restSeconds":60,"execution":"Abra a corda no final e mantenha cotovelos fixos.","advancedTechnique":"","notes":"Sem roubar com ombros.","lastLoad":0},
+        {"id":"b-curl","name":"Rosca Direta","group":"Biceps","sets":3,"reps":"10-12","rir":1,"restSeconds":75,"execution":"Punhos neutros e cotovelos proximos ao tronco.","advancedTechnique":"","notes":"Subida forte, descida controlada.","lastLoad":0}
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Treino C",
+      "title": "Posterior + Gluteo + Costas",
+      "focus": "Posterior, gluteos, dorsais e acabamento de peito",
+      "warmup": ["5 min esteira", "Mobilidade quadril"],
+      "exercises": [
+        {"id":"c-rdl","name":"Stiff RDL","group":"Posterior","sets":4,"reps":"8-10","rir":2,"restSeconds":150,"execution":"Quadril para tras, coluna neutra e barra proxima ao corpo.","advancedTechnique":"","notes":"Sinta alongamento nos posteriores.","lastLoad":0},
+        {"id":"c-bulgarian","name":"Agachamento Bulgaro Smith","group":"Gluteos","sets":4,"reps":"10-12","rir":2,"restSeconds":120,"execution":"Passada longa, tronco levemente inclinado e joelho estavel.","advancedTechnique":"","notes":"Conte reps por perna.","lastLoad":0},
+        {"id":"c-lying-curl","name":"Flexora Deitada","group":"Posterior","sets":3,"reps":"10-12","rir":1,"restSeconds":75,"execution":"Quadril colado no banco e pico controlado.","advancedTechnique":"Rest Pause","notes":"Nao tire o quadril do apoio.","lastLoad":0},
+        {"id":"c-seated-curl","name":"Flexora Sentada","group":"Posterior","sets":3,"reps":"12-15","rir":1,"restSeconds":75,"execution":"Alongue totalmente e contraia ate o final.","advancedTechnique":"Drop Set","notes":"Otima para tensao em comprimento muscular.","lastLoad":0},
+        {"id":"c-hipthrust","name":"Hip Thrust Smith","group":"Gluteos","sets":4,"reps":"10-12","rir":2,"restSeconds":90,"execution":"Tronco estavel, pico com gluteo contraido.","advancedTechnique":"","notes":"Nao transforme em extensao lombar.","lastLoad":0},
+        {"id":"c-pulldown","name":"Puxada Frontal","group":"Costas","sets":4,"reps":"8-10","rir":2,"restSeconds":120,"execution":"Puxe cotovelos para baixo e para tras.","advancedTechnique":"","notes":"Evite balanco excessivo.","lastLoad":0},
+        {"id":"c-row","name":"Remada Curvada","group":"Costas","sets":3,"reps":"8-10","rir":2,"restSeconds":120,"execution":"Hinge firme, barra em direcao ao abdomen.","advancedTechnique":"","notes":"Mantenha cervical neutra.","lastLoad":0},
+        {"id":"c-facepull","name":"Face Pull","group":"Ombros","sets":3,"reps":"15","rir":1,"restSeconds":60,"execution":"Puxe para a face com rotacao externa.","advancedTechnique":"","notes":"Saude escapular e deltoide posterior.","lastLoad":0},
+        {"id":"c-peck","name":"Peck Deck acabamento","group":"Peitoral","sets":2,"reps":"15-20","rir":1,"restSeconds":60,"execution":"Reps limpas e continuas para acabamento.","advancedTechnique":"","notes":"Volume extra sem carga alta.","lastLoad":0}
+      ]
+    }
+  ]
+}

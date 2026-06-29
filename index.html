@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+    <meta name="theme-color" content="#0A0A0A">
+    <meta name="color-scheme" content="dark">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Shape Rugby">
+    <meta name="format-detection" content="telephone=no">
+    <title>Shape Rugby</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon.svg">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="animations.css">
+  </head>
+  <body>
+    <div id="app-shell" class="app-shell">
+      <main id="app" class="app" aria-live="polite">
+        <section class="skeleton-screen" aria-label="Carregando aplicativo">
+          <div class="skeleton hero"></div>
+          <div class="skeleton row"></div>
+          <div class="skeleton row short"></div>
+          <div class="skeleton grid"></div>
+        </section>
+      </main>
+      <nav id="bottom-nav" class="bottom-nav" aria-label="Navegacao principal"></nav>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <input id="photo-input" type="file" accept="image/*" hidden>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

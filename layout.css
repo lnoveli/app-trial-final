@@ -1,0 +1,112 @@
+.app-shell {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  background: rgba(10, 10, 10, .82);
+  border-left: 1px solid rgba(255, 255, 255, .04);
+  border-right: 1px solid rgba(255, 255, 255, .04);
+}
+
+.app {
+  min-height: 100dvh;
+  padding: calc(18px + var(--safe-top)) 18px calc(102px + var(--safe-bottom));
+  overflow-x: hidden;
+}
+
+.screen {
+  display: grid;
+  gap: 18px;
+}
+
+.topbar,
+.session-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 2px;
+}
+
+.topbar.compact {
+  align-items: center;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.workout-list,
+.set-list,
+.technique-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.content-band,
+.chart-panel,
+.hero-panel,
+.exercise-focus,
+.timer-card,
+.workout-card,
+.technique-card {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .075), rgba(255, 255, 255, .035));
+  box-shadow: 0 16px 42px rgba(0, 0, 0, .22);
+  backdrop-filter: var(--blur);
+  -webkit-backdrop-filter: var(--blur);
+}
+
+.content-band,
+.chart-panel,
+.workout-card,
+.technique-card {
+  padding: 16px;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bottom-nav {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  z-index: 20;
+  width: min(100%, 480px);
+  transform: translateX(-50%);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  padding: 10px 12px calc(10px + var(--safe-bottom));
+  border-top: 1px solid rgba(255, 255, 255, .08);
+  background: rgba(10, 10, 10, .78);
+  backdrop-filter: blur(28px) saturate(1.4);
+  -webkit-backdrop-filter: blur(28px) saturate(1.4);
+}
+
+@media (display-mode: standalone) {
+  .app-shell {
+    max-width: none;
+    border: 0;
+  }
+}
+
+@media (min-width: 760px) {
+  .app-shell {
+    margin-top: 18px;
+    margin-bottom: 18px;
+    min-height: calc(100dvh - 36px);
+    border-radius: 32px;
+  }
+}
